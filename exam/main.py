@@ -23,7 +23,6 @@ def is_stolen(log):
 def is_night(log, rules):
     return log["time"] > rules["night_starts"] or log["time"] < rules["night_ends"]
 
-# SOme new supeer charge, I can't spell anymore
 
 for log in logs:
     if is_stolen(log):
